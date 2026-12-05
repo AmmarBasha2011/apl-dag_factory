@@ -1,0 +1,20 @@
+{
+  "name": "dag_factory",
+  "package": "dag-factory",
+  "version": "1.0.0",
+  "title": "مكتبة dag_factory — مكتبة dagfactory للغة APL للغة APL",
+  "description": "مكتبة dagfactory للغة APL. كلمات عربية للغة APL تلف حزمة dagfactory.",
+  "entry": "dag_factory_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "dag-factory"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "dag_factory"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-dag_factory"
+}
